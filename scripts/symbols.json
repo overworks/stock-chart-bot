@@ -5039,6 +5039,10 @@
     "value": "KRW-STX"
   },
   {
+    "key": "스테이블",
+    "value": "KRW-STABLE"
+  },
+  {
     "key": "스테이터스네트워크토큰",
     "value": "KRW-SNT"
   },
